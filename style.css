@@ -1,0 +1,89 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("https://previews.123rf.com/images/ekmelica/ekmelica1608/ekmelica160800085/60772097-monochrome-seamless-music-pattern-in-doodle-style-on-white-background-hand-drawn-musical-theme-with.jpg");
+}
+
+.container {
+    width: 350px;
+    margin: 100px;
+}
+
+.background {
+    background-color:rgb(182, 182, 182);
+    height: 600px;
+    margin: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.9);
+}
+
+#controls i {
+    font-size: 30px;
+    color: rgb(35, 134, 246);
+    margin-right: 20px;
+}
+
+#progress {
+    margin-bottom: 20px;
+}
+
+#progress .times {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#progress-bar {
+    width: 100%;
+}
+
+#music-image {
+    width: 100%;
+    height: 200px;            
+    object-fit: cover;          
+    border-radius: 5px;
+}
+
+
+p {
+    font-family: Arial;
+    line-height: 1.1;
+    color: rgb(1, 1, 1)
+}
+
+#add-delete-buttons {
+    margin-top: 20px;
+    text-align: center;
+}
+
+#add-delete-buttons button {
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#delete-music:hover {
+    background-color: #ff8484;
+}
+
+#add-music:hover {
+    background-color: #a5ff91;
+}
+
+#add-music {
+    background-color: rgba(86, 252, 86, 0.97);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    height: 30px;
+    margin-right: 150px;
+}
+
+#delete-music {
+    background-color: rgb(255, 85, 85);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    height: 30px;
+}
+
